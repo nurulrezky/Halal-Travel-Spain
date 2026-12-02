@@ -1,0 +1,61 @@
+id;tipe;kota;nama;jenis;masakan;diet_halal;tanda_halal;jalan;nomor;lat;lon
+3417781515;node;Madrid;Ankara Food;fast_food;kebab;yes;Menyediakan halal;;;40.4060124;-3.693159
+4213675799;node;Madrid;Matbah;fast_food;kebab;only;Hanya halal;Calle de Espoz y Mina;9;40.4155382;-3.7022583
+4773088422;node;Madrid;Yatai Market;restaurant;asian;yes;Menyediakan halal;Calle del Doctor Cortezo;10;40.4129783;-3.7039453
+8947051748;node;Madrid;Sabor Nusantara;restaurant;indonesian;yes;Menyediakan halal;;;40.4359248;-3.6998372
+9077087084;node;Madrid;;fast_food;kebab;yes;Menyediakan halal;;;40.4153927;-3.7020683
+9466965246;node;Madrid;Vips;restaurant;international;yes;Menyediakan halal;;;40.4141002;-3.6698593
+11107306650;node;Madrid;Restaurante Atxuri;restaurant;spanish arab palestinian;yes;Menyediakan halal;Calle de Argumosa;21;40.4081419;-3.6982442
+12038056431;node;Madrid;UrVan;fast_food;;only;Hanya halal;;;40.4152949;-3.7022058
+13301582272;node;Madrid;La nueva troje Chamberí;restaurant;burger breakfast spanish tex-mex peruvian brunch sandwich;yes;Menyediakan halal;Calle de Carranza;12;40.4294555;-3.703975
+13610209297;node;Madrid;ArArt Gyros;fast_food;kebab;yes;Menyediakan halal;Calle de la Golondrina;37;40.4509522;-3.784932
+3768896550;node;Barcelona;Kapadokya;fast_food;kebab;yes;Menyediakan halal;Carrer de la Fusteria;6;41.3812734;2.1809075
+5576948021;node;Barcelona;La Caravana;restaurant;kebab;yes;Menyediakan halal;Carrer de Mozart;15;41.3993287;2.1581992
+5902488285;node;Barcelona;Bismillah-Kebabish;fast_food;kebab pakistani falafel;yes;Menyediakan halal;Carrer de Joaquín Costa;22;41.3819856;2.1664942
+8686618291;node;Barcelona;Rouras;restaurant;burger regional chicken pasta curry sandwich salad sausage;yes;Menyediakan halal;Carrer d'Eduardo Conde;46;41.3945992;2.1211015
+8888367404;node;Barcelona;Beirut;restaurant;lebanese;yes;Menyediakan halal;;;41.3771025;2.1777049
+8888777749;node;Barcelona;Pantry;restaurant;;yes;Menyediakan halal;;;41.4160357;2.1748853
+8890000637;node;Barcelona;Türk Kebab;fast_food;kebab pizza;yes;Menyediakan halal;Passeig de Lluís Companys;2;41.3895713;2.1835338
+9890583717;node;Barcelona;Sumac & Mambo;restaurant;persian middle_eastern mediterranean;yes;Menyediakan halal;Carrer d'Enric Granados;30;41.3903707;2.1591939
+10726771015;node;Barcelona;Thai Barcelona;restaurant;thai;yes;Menyediakan halal;Carrer de la Diputació;273;41.3910331;2.1676635
+10780364141;node;Barcelona;A la turca;fast_food;turkish;yes;Menyediakan halal;Carrer Nou de la Rambla;123;41.3736682;2.1688262
+10899303438;node;Barcelona;My Friend;cafe;turkish;yes;Menyediakan halal;Carrer del Comte Borrell;290;41.3893661;2.1470542
+11295583534;node;Barcelona;El Parc;restaurant;;yes;Menyediakan halal;Passeig de Pujades;5;41.3895642;2.1838271
+11540665588;node;Barcelona;Barna Bites;restaurant;;only;Hanya halal;Carrer d'Aragó;235;41.3904858;2.1623312
+13243788629;node;Barcelona;Shawarma Haifa;restaurant;kebab;yes;Menyediakan halal;Consell de Cent;559;41.4039993;2.1825886
+13248163971;node;Barcelona;Maison Limousin;restaurant;steak_house burger;yes;Menyediakan halal;Gran Via de les Corts Catalanes;603;41.3888422;2.167055
+14222189611;node;Barcelona;Fogata;restaurant;;yes;Menyediakan halal;Carrer de la Marina;57;41.3914407;2.1908798
+4816209921;node;Granada;Riad Elvira;restaurant;arab;yes;Menyediakan halal;Calle Elvira;13;37.1771967;-3.597106
+5890718186;node;Granada;Mister Noodles;fast_food;noodle;yes;Menyediakan halal;Calle Emperatriz Eugenia;9;37.1758966;-3.6067395
+6001734501;node;Granada;Papas Elvira;fast_food;arab chicken curry diner spanish;only;Hanya halal;Calle Elvira;9;37.1770174;-3.5968852
+6987113143;node;Granada;El Taj Halal;restaurant;indian kebab arab;yes;Menyediakan halal;Calle Reyes Católicos;52;37.1763014;-3.5964928
+6987113162;node;Granada;Kebab Los Reyes;fast_food;kebab;yes;Menyediakan halal;;;37.176177;-3.5967156
+8939771139;node;Granada;Kabab King;fast_food;kebab;only;Hanya halal;;;37.1769932;-3.5968688
+8945131126;node;Granada;Capricho Nazarí;cafe;;only;Hanya halal;;;37.1764325;-3.6007241
+8946338807;node;Granada;El Pincho;fast_food;kebab;only;Hanya halal;;;37.185113;-3.6085503
+9904192221;node;Granada;Muglia 2;restaurant;indian;yes;Menyediakan halal;Calle Joaquín Costa;4;37.1765886;-3.5972678
+10220795719;node;Granada;Kasbah Tea House;restaurant;;yes;Menyediakan halal;;;37.1777875;-3.5974133
+10591500155;node;Granada;Cafecitó en Graná;cafe;regional;yes;Menyediakan halal;;;37.1748627;-3.6027863
+11435498148;node;Granada;Fritsky;fast_food;fries;yes;Menyediakan halal;Plaza de Cauchiles;1;37.1740822;-3.5999399
+11511912011;node;Granada;Mi pizza artesana;fast_food;pizza;yes;Menyediakan halal;;;37.1762629;-3.6083354
+12101176289;node;Granada;Nemrut;restaurant;turkish;yes;Menyediakan halal;;;37.1724441;-3.5987467
+13539005266;node;Granada;Padthaiwok;fast_food;thai;yes;Menyediakan halal;;;37.1736974;-3.5943482
+14349296534;node;Granada;Restaurante Seda Club;restaurant;spanish regional international;yes;Menyediakan halal;;;37.1757265;-3.6019552
+14359143106;node;Granada;Marchica;fast_food;kebab;yes;Menyediakan halal;;;37.1792663;-3.5986173
+2290757466;node;Sevilla;Arabesca;restaurant;arab;yes;Menyediakan halal;;;37.3819504;-5.9909458
+5375755671;node;Sevilla;La Alcoba;restaurant;moroccan;yes;Menyediakan halal;Calle Santa Clara;64;37.401061;-5.9963559
+6620598488;node;Sevilla;El Rincón de Beirut;restaurant;lebanese;yes;Menyediakan halal;Calle San Fernando;21;37.382018;-5.9910428
+8143518814;node;Sevilla;Ozturk Kebab Fast Food;restaurant;turkish;yes;Menyediakan halal;Calle Administrador Gutiérrez Anaya;5;37.4064836;-5.9343823
+10865073525;node;Valencia;Habibi;restaurant;lebanese;yes;Menyediakan halal;Carrer d'Isabel la Catòlica;22;39.4673866;-0.3696083
+10961250803;node;Valencia;Tacos Don kebab;fast_food;burger kebab pizza;only;Hanya halal;Avinguda del Doctor Waksman;36;39.4558821;-0.3718391
+13288974396;node;Valencia;Fusión Kebab & Pizza;restaurant;pizza kebab;yes;Menyediakan halal;;;39.4792491;-0.3401241
+4218595181;node;Malaga;World Giraffe Kitchen;fast_food;american asian spanish;yes;Menyediakan halal;;;36.6768761;-4.4935706
+4861908431;node;Malaga;Mr Kebab;fast_food;kebab;yes;Menyediakan halal;Calle Cristo de la Epidemia;53;36.7299643;-4.4150647
+5398804528;node;Malaga;Estambul Kebab Pizza;fast_food;kebab;yes;Menyediakan halal;Alameda Principal;10;36.7180758;-4.4222785
+7247211932;node;Malaga;Sultan Golden Curry;restaurant;indian pakistani;yes;Menyediakan halal;Camino Guadalmar a la Loma;4;36.6672383;-4.4746592
+9919507895;node;Malaga;Mafalda;fast_food;burger;yes;Menyediakan halal;Paseo Marítimo El Pedregal;71;36.7208838;-4.3717299
+12176675443;node;Malaga;Malaka;fast_food;kebab;yes;Menyediakan halal;;;36.7229734;-4.4206034
+13937895232;node;Malaga;Azafrán;restaurant;moroccan;yes;Menyediakan halal;Calle Fernando Camino;22;36.7185163;-4.4093721
+2941726167;node;Cordoba;Laor Kebab;fast_food;kebab pakistani;yes;Menyediakan halal;Calle Alfayatas;6;37.8793451;-4.7775495
+8935927297;node;Cordoba;Estambul;fast_food;kebab;yes;Menyediakan halal;;;37.8844254;-4.7761788
+852533816;way;Cordoba;Los Almendros;restaurant;pizza regional;yes;Menyediakan halal;;;37.9005992;-4.8819521
